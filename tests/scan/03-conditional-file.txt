@@ -1,0 +1,7 @@
+examples/03-conditional/src/main/file.c:4    @pub         define    FILE_HAS_NAME
+examples/03-conditional/src/main/file.c:7    PUB          struct    file
+examples/03-conditional/src/main/file.c:15   PVT          function  win_error
+examples/03-conditional/src/main/file.c:20   PUB          function  file_open
+examples/03-conditional/src/main/file.c:25   PUB          function  file_open
+examples/03-conditional/src/main/file.c:29   PUB          function  file_sync
+exit 0

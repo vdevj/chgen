@@ -1,0 +1,8 @@
+# Fills in the version in source downloads.
+src/version.sh export-subst
+
+# Not counted in GitHub's language statistics.
+vendor/** linguist-vendored
+tests/** linguist-vendored
+examples/** linguist-documentation
+docs/** linguist-documentation

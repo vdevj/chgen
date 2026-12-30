@@ -1,0 +1,8 @@
+# A library with its own names.
+source_dir = "code" # not src/main
+public_dir   =   "mylib"
+package_dir = "internal"
+private_dir = "own"
+macros_header = "myMacros.h"
+require_include_markers = true
+require_package_includes = false

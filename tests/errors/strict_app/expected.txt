@@ -1,0 +1,4 @@
+src/main/a.c:2:1: error: <stdio.h> has no marker: use // @pkg or // @pvt
+src/main/a.c:3:1: error: shared has no marker: use PKG or PVT static
+src/main/a.c:4:1: error: struct s has no marker: use PKG or PVT
+exit 1

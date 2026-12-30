@@ -1,0 +1,8 @@
+src/main/a.c:4:1: error: marked struct t needs a tag: typedef struct t {...} t;
+src/main/a.c:5:1: error: marked enum u needs a tag: typedef enum u {...} u;
+src/main/a.c:6:1: error: marked enum needs a tag: enum name {...};
+src/main/a.c:7:1: error: nested union as needs a tag, such as union as_union
+src/main/a.c:8:1: error: nested struct list needs a tag, such as struct list_struct
+src/main/a.c:9:1: error: nested enum kind needs a tag, such as enum kind_enum
+src/main/a.c:10:1: error: nested enum needs a tag
+exit 1

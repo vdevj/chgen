@@ -1,0 +1,13 @@
+examples/01-basic/src/main/vec.c:3    @pub         include   <stdint.h>
+examples/01-basic/src/main/vec.c:6    @pub         define    VEC_DIMS
+examples/01-basic/src/main/vec.c:8    @pkg         define    VEC_SQUARE
+examples/01-basic/src/main/vec.c:12   PUB          typedef   vec
+examples/01-basic/src/main/vec.c:18   PUB          variable  vec_steps
+examples/01-basic/src/main/vec.c:21   PKG          struct    vec_stats
+examples/01-basic/src/main/vec.c:25   PKG          variable  vec_stats
+examples/01-basic/src/main/vec.c:28   PUB          function  vec_add
+examples/01-basic/src/main/vec.c:33   PKG          function  vec_length_squared
+examples/01-basic/src/main/vec.c:37   PVT          function  count_add
+examples/01-basic/src/main/vec.c:41   PVT          function  print_one
+examples/01-basic/src/main/vec.c:46   PUB          function  vec_print
+exit 0

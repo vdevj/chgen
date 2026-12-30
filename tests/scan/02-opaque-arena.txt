@@ -1,0 +1,9 @@
+examples/02-opaque/src/main/arena.c:3    @pub         include   <stddef.h>
+examples/02-opaque/src/main/arena.c:4    @pub         include   <stdint.h>
+examples/02-opaque/src/main/arena.c:8    PUB OPQ      typedef   arena
+examples/02-opaque/src/main/arena.c:15   PUB OPQ PKG  struct    arena_pool
+examples/02-opaque/src/main/arena.c:20   PUB OPQ      enum      arena_state
+examples/02-opaque/src/main/arena.c:25   PUB          function  arena_new
+examples/02-opaque/src/main/arena.c:32   PUB          function  arena_free
+examples/02-opaque/src/main/arena.c:38   PUB          function  arena_get_state
+exit 0

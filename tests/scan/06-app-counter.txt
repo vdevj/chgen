@@ -1,0 +1,5 @@
+examples/06-app/src/main/counter.c:5    OPQ PKG      struct    counter
+examples/06-app/src/main/counter.c:9    PVT          variable  shared
+examples/06-app/src/main/counter.c:11   PKG          function  counter_get
+examples/06-app/src/main/counter.c:15   PKG          function  counter_next
+exit 0

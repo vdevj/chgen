@@ -1,0 +1,5 @@
+examples/05-cross-file/src/main/draw.c:3    @pub         include   "public/shape.h"
+examples/05-cross-file/src/main/draw.c:6    PVT          struct    node
+examples/05-cross-file/src/main/draw.c:11   PVT          function  draw_node
+examples/05-cross-file/src/main/draw.c:16   PUB          function  draw
+exit 0

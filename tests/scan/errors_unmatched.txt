@@ -1,0 +1,4 @@
+tests/scan/errors_unmatched.c:1:1: error: this has no matching #if
+tests/scan/errors_unmatched.c:2:1: error: this #if has no #endif
+tests/scan/errors_unmatched.c:3    PUB          variable  x
+exit 1

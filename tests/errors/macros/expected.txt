@@ -1,0 +1,3 @@
+src/main/late.c:3:1: error: include chgen_macros.h before using PUB OPQ on line 2
+src/main/missing.c:4:5: error: PKG needs #include "chgen_macros.h" at the top of the file
+exit 1

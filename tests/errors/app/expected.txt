@@ -1,0 +1,8 @@
+src/main/a.c:3:20: error: this project has no public headers: use // @pkg
+src/main/a.c:4:9: error: this project has no public headers: use /* @pkg */
+src/main/a.c:5:1: error: this project has no public headers: use PKG
+src/main/a.c:6:1: error: this project has no public headers: use PKG
+src/main/a.c:7:1: error: OPQ needs PKG
+src/main/a.c:8:1: error: g has no marker: use PKG, PVT static or static
+src/main/b.c:2:1: error: include package/a.h instead
+exit 1

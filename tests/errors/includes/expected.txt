@@ -1,0 +1,12 @@
+src/main/a.c:1:1: error: the first include must be private/a.h
+src/main/a.c:3:1: error: include private/a.h instead, which includes this
+src/main/a.c:4:1: error: include private/a.h instead, which includes this
+src/main/a.c:5:1: error: include package/net/b.h instead, or mark this // @pub if public/a.h needs it
+src/main/a.c:7:1: error: include package/net/b.h instead, or mark this // @pub if public/a.h needs it
+src/main/a.c:9:1: error: a public header can't include a package header
+src/main/a.c:11:1: error: only src/main/net/b.c can include private/net/b.h
+src/main/net/b.c:1:1: error: "private/net/b.h" never needs a marker
+src/main/net/b.c:2:1: error: "chgen_macros.h" never needs a marker
+src/main/none.c:1:1: error: include private/none.h instead, which includes this
+src/main/only_comment.c:1:1: error: the first include must be private/only_comment.h
+exit 1

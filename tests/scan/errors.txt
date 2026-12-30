@@ -1,0 +1,18 @@
+tests/scan/errors.c:1:1: error: OPQ needs PUB or PKG
+tests/scan/errors.c:2:1: error: use one of PUB, PKG or PVT; only PUB OPQ PKG can be combined
+tests/scan/errors.c:3:1: error: OPQ can't be used with PVT
+tests/scan/errors.c:4:1: error: the same marker is used twice
+tests/scan/errors.c:5:1: error: can't parse this declaration
+tests/scan/errors.c:7:5: error: markers must come first on a file-scope declaration
+tests/scan/errors.c:9:1: error: this must mark an #include or #define
+tests/scan/errors.c:12:8: error: this must mark an #include or #define
+tests/scan/errors.c:13:1: error: put the marker before the macro's name: #define /* @pub */ H
+tests/scan/errors.c:14:13: error: put the marker before the macro's name: #define /* @pkg */ H
+tests/scan/errors.c:17:1: error: can't parse this declaration
+tests/scan/errors.c:1    OPQ          struct    a
+tests/scan/errors.c:2    PUB PKG      variable  b
+tests/scan/errors.c:3    OPQ PVT      struct    c
+tests/scan/errors.c:4    PUB          variable  d
+tests/scan/errors.c:15   PUB          struct    name
+tests/scan/errors.c:16   PUB          variable  after
+exit 1

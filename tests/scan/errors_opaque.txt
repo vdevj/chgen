@@ -1,0 +1,7 @@
+tests/scan/errors_opaque.c:1:1: error: OPQ only works on structs, unions and enums
+tests/scan/errors_opaque.c:2:1: error: OPQ only works on structs, unions and enums
+tests/scan/errors_opaque.c:3:1: error: OPQ only works on structs, unions and enums
+tests/scan/errors_opaque.c:4:1: error: marked struct untagged needs a tag: typedef struct untagged {...} untagged;
+tests/scan/errors_opaque.c:5:1: error: an OPQ enum needs an underlying type, such as enum e : uint8_t
+tests/scan/errors_opaque.c:6    PUB OPQ      enum      ok
+exit 1

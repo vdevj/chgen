@@ -1,0 +1,12 @@
+src/main/a.c:3:1: error: <stdio.h> has no marker: use // @pub, // @pkg or // @pvt
+src/main/a.c:6:1: error: f has no marker: use PVT
+src/main/a.c:7:1: error: v has no marker: use PVT
+src/main/a.c:8:1: error: c has no marker: use PVT
+src/main/a.c:9:1: error: shared has no marker: use PUB, PKG or PVT static
+src/main/a.c:10:1: error: maybe has no marker: use PUB, PKG or PVT
+src/main/a.c:11:1: error: struct s has no marker: use PUB, PKG or PVT
+src/main/a.c:12:1: error: union u has no marker: use PUB, PKG or PVT
+src/main/a.c:13:1: error: enum e has no marker: use PUB, PKG or PVT
+src/main/a.c:14:1: error: enum without a name has no marker: use PUB, PKG or PVT
+src/main/a.c:15:1: error: typedef number has no marker: use PUB, PKG or PVT
+exit 1

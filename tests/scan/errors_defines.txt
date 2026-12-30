@@ -1,0 +1,14 @@
+tests/scan/errors_defines.c:1:1: error: put the marker before the macro's name: #define /* @pub */ ABOVE
+tests/scan/errors_defines.c:3:1: error: put the marker before the macro's name: #define /* @pkg */ BLOCK_ABOVE
+tests/scan/errors_defines.c:5:15: error: put the marker before the macro's name: #define /* @pvt */ AFTER
+tests/scan/errors_defines.c:6:18: error: put the marker before the macro's name: #define /* @pkg */ AT_END
+tests/scan/errors_defines.c:7:28: error: put the marker before the macro's name: #define /* @pkg */ TWICE
+tests/scan/errors_defines.c:8:20: error: this line already has a marker
+tests/scan/errors_defines.c:9:10: error: this must mark an #include or #define
+tests/scan/errors_defines.c:10:1: error: can't parse this line
+tests/scan/errors_defines.c:12:8: error: this must mark an #include or #define
+tests/scan/errors_defines.c:13:20: error: put the marker before the macro's name: #define /* @pkg */ LINE_END
+tests/scan/errors_defines.c:15:9: error: put the marker before the macro's name: #define /* @pub */ MULTI_END
+tests/scan/errors_defines.c:16:1: error: can't parse this line
+tests/scan/errors_defines.c:7    @pub         define    TWICE
+exit 1

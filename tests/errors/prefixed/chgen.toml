@@ -1,0 +1,2 @@
+prefixed_macros = true
+require_all_markers = false

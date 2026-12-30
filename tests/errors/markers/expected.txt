@@ -1,0 +1,6 @@
+src/main/a.c:10:5: error: f is PKG here but PUB on line 5
+src/main/a.c:11:1: error: s has no marker here but is PUB on line 6
+src/main/a.c:12:1: error: LIMIT has no marker here but is PUB on line 7
+src/main/a.c:13:1: error: g has no marker here but is PVT on line 8
+src/main/a.c:23:9: error: o2 is PUB OPQ here but PUB on line 21
+exit 1

@@ -1,0 +1,5 @@
+examples/05-cross-file/src/main/shape.c:4    PUB          struct    shape
+examples/05-cross-file/src/main/shape.c:10   PVT          struct    node
+examples/05-cross-file/src/main/shape.c:14   PVT          function  node_value
+examples/05-cross-file/src/main/shape.c:18   PKG          function  shape_area
+exit 0

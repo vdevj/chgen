@@ -1,0 +1,15 @@
+src/main/a.c:14:19: error: f is PUB but uses struct t, which has no marker
+src/main/a.c:15:19: error: g is PUB but uses struct p, which is PKG
+src/main/a.c:16:12: error: h is PKG but uses q, which is PVT
+src/main/a.c:17:15: error: array is PUB but uses COUNT, which has no marker
+src/main/a.c:18:5: error: SIZE needs /* @pub */, because sized is PUB
+src/main/a.c:19:25: error: measured is PUB but uses number, which has no marker
+src/main/a.c:20:11: error: get is PUB but uses union un, which is PKG
+src/main/a.c:21:5: error: HAS_NAME needs /* @pub */, because user is PUB
+src/main/a.c:26:5: error: user is PUB but uses q, which is PVT
+src/main/a.c:27:21: error: user is PUB but uses COUNT, which has no marker
+src/main/a.c:29:1: error: PACKAGE_ONLY needs /* @pub */, because guarded is PUB
+src/main/a.c:32:1: error: HAS_NAME needs /* @pkg */, because needs_name is PKG
+src/main/a.c:35:1: error: SIZE needs /* @pub */, because DOUBLE is PUB
+src/main/a.c:36:1: error: NEW_T is PUB but uses struct t, which has no marker
+exit 1

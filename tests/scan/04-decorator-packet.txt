@@ -1,0 +1,8 @@
+examples/04-decorator/src/main/packet.c:4    @pub         define    NET_API
+examples/04-decorator/src/main/packet.c:5    @pub         define    NET_PURE
+examples/04-decorator/src/main/packet.c:6    @pub         define    NET_PACKED
+examples/04-decorator/src/main/packet.c:8    PUB          struct    packet
+examples/04-decorator/src/main/packet.c:17   PUB          function  packet_next
+examples/04-decorator/src/main/packet.c:21   PUB          function  packet_size
+examples/04-decorator/src/main/packet.c:25   PUB          function  packet_check
+exit 0

@@ -1,0 +1,6 @@
+tests/scan/errors_split.c:2:1: error: an #if splits this declaration: put whole declarations inside the #if
+tests/scan/errors_split.c:4:1: error: an #if splits this declaration: put whole declarations inside the #if
+tests/scan/errors_split.c:8:1: error: an #if splits this declaration: put whole declarations inside the #if
+tests/scan/errors_split.c:14:1: error: can't parse this declaration
+tests/scan/errors_split.c:13   PUB          variable  fine
+exit 1

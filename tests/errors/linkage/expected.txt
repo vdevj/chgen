@@ -1,0 +1,18 @@
+src/main/a.c:4:1: error: add has no marker: use PUB, PKG, PVT static or static
+src/main/a.c:5:1: error: variable has no marker: use PUB, PKG, PVT static or static
+src/main/a.c:6:1: error: with_value has no marker: use PUB, PKG, PVT static or static
+src/main/a.c:8:1: error: defined has no marker: use PUB, PKG, PVT static or static
+src/main/a.c:12:1: error: instance has no marker: use PUB, PKG, PVT static or static
+src/main/a.c:16:5: error: f is PVT but not static
+src/main/a.c:17:5: error: v is PVT but not static
+src/main/a.c:18:5: error: g is PUB but static
+src/main/a.c:19:5: error: w is PKG but static
+src/main/a.c:20:5: error: limit is PUB but static
+src/main/a.c:21:5: error: PUB and PKG inline functions are not supported
+src/main/a.c:22:5: error: PUB and PKG inline functions are not supported
+src/main/a.c:24:8: error: markers must come first on a file-scope declaration
+src/main/a.c:33:5: error: LOCAL needs /* @pvt */, because macro_private is PVT
+src/main/a.c:34:5: error: LOCAL needs /* @pub */, because macro_public is PUB
+src/main/a.c:34:5: error: macro_public is PUB but static
+src/main/a.c:35:1: error: macro_shared has no marker: use PUB, PKG, PVT static or static
+exit 1

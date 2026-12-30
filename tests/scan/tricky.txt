@@ -1,0 +1,25 @@
+tests/scan/tricky.c:20:1: error: marked struct untagged needs a tag: typedef struct untagged {...} untagged;
+tests/scan/tricky.c:25:1: error: declare the type and the name after it separately, or if that name is a macro, put it before the type's name
+tests/scan/tricky.c:12   PUB          function  split_line
+tests/scan/tricky.c:13   PUB          function  pointer
+tests/scan/tricky.c:14   PUB          function  get
+tests/scan/tricky.c:15   PUB          variable  callback
+tests/scan/tricky.c:16   PUB          variable  table, count
+tests/scan/tricky.c:17   PUB          variable  a, b, c
+tests/scan/tricky.c:18   PUB          function  parens
+tests/scan/tricky.c:19   PUB          typedef   handler
+tests/scan/tricky.c:21   PUB          enum      color
+tests/scan/tricky.c:22   PUB          union     number
+tests/scan/tricky.c:23   PUB          function  attr
+tests/scan/tricky.c:24   PUB          function  nodiscard
+tests/scan/tricky.c:26   PVT          function  twice
+tests/scan/tricky.c:28   @pub         define    ONE
+tests/scan/tricky.c:29   @pkg         define    TWO
+tests/scan/tricky.c:31   @pvt         define    THREE
+tests/scan/tricky.c:33   @pub         include   "public/a.h"
+tests/scan/tricky.c:36   PUB          variable  in_if
+tests/scan/tricky.c:38   PKG          variable  nested
+tests/scan/tricky.c:41   PUB          variable  in_elif
+tests/scan/tricky.c:43   PUB          variable  in_else
+tests/scan/tricky.c:44   @pkg         include   <stdio.h>
+exit 1
